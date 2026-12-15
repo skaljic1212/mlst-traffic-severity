@@ -1,0 +1,413 @@
+{
+  "feature_order": [
+    "day_of_week",
+    "first_road_class",
+    "road_type",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "pedestrian_crossing",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "carriageway_hazards",
+    "urban_or_rural_area",
+    "trunk_road_flag",
+    "veh_pedal_cycle",
+    "veh_motorcycle",
+    "veh_car",
+    "veh_light_goods",
+    "veh_heavy_goods",
+    "veh_bus",
+    "veh_other",
+    "speed_limit",
+    "hour",
+    "month"
+  ],
+  "categorical": {
+    "day_of_week": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "labels": {
+        "1": "Sunday",
+        "2": "Monday",
+        "3": "Tuesday",
+        "4": "Wednesday",
+        "5": "Thursday",
+        "6": "Friday",
+        "7": "Saturday"
+      }
+    },
+    "first_road_class": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "1": "Motorway",
+        "2": "A(M)",
+        "3": "A",
+        "4": "B",
+        "5": "C",
+        "6": "Unclassified"
+      }
+    },
+    "road_type": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "7",
+        "9"
+      ],
+      "labels": {
+        "1": "Roundabout",
+        "2": "One way street",
+        "3": "Dual carriageway",
+        "6": "Single carriageway",
+        "7": "Slip road",
+        "9": "Unknown"
+      }
+    },
+    "junction_detail": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "0",
+        "13",
+        "16",
+        "17",
+        "18",
+        "19",
+        "99"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "0": "Not at junction or within 20 metres",
+        "13": "T or staggered junction",
+        "16": "Crossroads",
+        "17": "Junction with more than four arms (not roundabout)",
+        "18": "Using private drive or entrance",
+        "19": "Other junction",
+        "99": "unknown (self reported)"
+      }
+    },
+    "junction_control": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "1": "Authorised person",
+        "2": "Auto traffic signal",
+        "3": "Stop sign",
+        "4": "Give way or uncontrolled",
+        "9": "unknown (self reported)"
+      }
+    },
+    "second_road_class": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "0": "Not at junction or within 20 metres",
+        "1": "Motorway",
+        "2": "A(M)",
+        "3": "A",
+        "4": "B",
+        "5": "C",
+        "6": "Unclassified",
+        "9": "Unknown (self rep only)"
+      }
+    },
+    "pedestrian_crossing": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "0",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "99"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "0": "No physical crossing facility within 50m",
+        "11": "Human crossing control by school crossing patrol",
+        "12": "Human crossing control by other authorised person",
+        "13": "Zebra crossing",
+        "14": "Pedestrian light crossing (pelican or puffin or toucan or similar)",
+        "15": "Pedestrian phase at traffic signal",
+        "16": "Footbridge or subway",
+        "17": "Central refuge - no other controls",
+        "99": "unknown (self reported)"
+      }
+    },
+    "light_conditions": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "1",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "1": "Daylight",
+        "4": "Darkness - lights lit",
+        "5": "Darkness - lights unlit",
+        "6": "Darkness - no lighting",
+        "7": "Darkness - lighting unknown"
+      }
+    },
+    "weather_conditions": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "labels": {
+        "1": "Fine no high winds",
+        "2": "Raining no high winds",
+        "3": "Snowing no high winds",
+        "4": "Fine + high winds",
+        "5": "Raining + high winds",
+        "6": "Snowing + high winds",
+        "7": "Fog or mist",
+        "8": "Other",
+        "9": "Unknown"
+      }
+    },
+    "road_surface_conditions": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "9"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "1": "Dry",
+        "2": "Wet or damp",
+        "3": "Snow",
+        "4": "Frost or ice",
+        "5": "Flood over 3cm. deep",
+        "9": "unknown (self reported)"
+      }
+    },
+    "carriageway_hazards": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "0",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "99"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "0": "(no label)",
+        "11": "Defective traffic signals",
+        "12": "Permanent road signing or markings defective or obscured or inadequate",
+        "13": "Roadworks",
+        "14": "Oil or diesel",
+        "15": "Mud",
+        "16": "Dislodged vehicle load in carriageway",
+        "17": "Other object in carriageway",
+        "18": "Involvement with previous collision",
+        "19": "Pedestrian in carriageway - not injured",
+        "20": "Any animal in carriageway (except ridden horse)",
+        "21": "Poor or defective road surface",
+        "99": "unknown (self reported)"
+      }
+    },
+    "urban_or_rural_area": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "1",
+        "2",
+        "3"
+      ],
+      "labels": {
+        "1": "Urban",
+        "2": "Rural",
+        "3": "Unallocated"
+      }
+    },
+    "trunk_road_flag": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "-1",
+        "1",
+        "2"
+      ],
+      "labels": {
+        "-1": "Data missing or out of range",
+        "1": "Trunk (Roads managed by Highways England)",
+        "2": "Non-trunk"
+      }
+    },
+    "veh_pedal_cycle": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_motorcycle": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_car": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_light_goods": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_heavy_goods": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_bus": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    },
+    "veh_other": {
+      "dtype": "string (DfT code)",
+      "codes_seen_in_development": [
+        "0",
+        "1"
+      ],
+      "labels": {
+        "0": "Not involved",
+        "1": "Involved"
+      }
+    }
+  },
+  "numeric": {
+    "speed_limit": {
+      "dtype": "float",
+      "min": 20.0,
+      "max": 70.0,
+      "missing_allowed": true
+    },
+    "hour": {
+      "dtype": "float",
+      "min": 0.0,
+      "max": 23.0,
+      "missing_allowed": true
+    },
+    "month": {
+      "dtype": "float",
+      "min": 1.0,
+      "max": 12.0,
+      "missing_allowed": true
+    }
+  },
+  "output_classes": {
+    "0": "Slight",
+    "1": "Serious",
+    "2": "Fatal"
+  },
+  "note": "Pass a pandas DataFrame with these columns in this order. Unseen codes are pooled with rare codes by the fitted encoder; NaN numerics are imputed or handled natively by the model."
+}

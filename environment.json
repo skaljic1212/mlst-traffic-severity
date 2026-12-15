@@ -1,0 +1,18 @@
+{
+  "python": "3.13.18",
+  "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.0",
+    "openpyxl": "3.1.5",
+    "folium": "0.20.0",
+    "branca": "0.8.2",
+    "ipywidgets": "7.7.1"
+  },
+  "colab": false
+}

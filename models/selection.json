@@ -1,0 +1,15 @@
+{
+  "selected_family": "LogisticRegression",
+  "selected_params": {
+    "C": 0.1,
+    "class_weight": null
+  },
+  "selected_sha256": "b75c0e51d342883fa72c0dae9f770130cc53fade2e02b18d83771afbdc7fd076",
+  "model_files": [
+    "Dummy_pipeline.joblib",
+    "LogisticRegression_pipeline.joblib",
+    "RandomForest_pipeline.joblib",
+    "HistGradientBoosting_pipeline.joblib",
+    "XGBoost_pipeline.joblib"
+  ]
+}

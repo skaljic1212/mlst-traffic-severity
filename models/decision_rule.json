@@ -1,0 +1,22 @@
+{
+  "rule": "predicted class = argmax(probability * weight)",
+  "class_order": [
+    "Slight",
+    "Serious",
+    "Fatal"
+  ],
+  "weights": [
+    1.0,
+    2.35,
+    11.687
+  ],
+  "tuned_on": "out-of-fold grouped-CV probabilities of the selected configuration (development data only)",
+  "cv_macro_f1_argmax": 0.31085445723341854,
+  "cv_macro_f1_tuned": 0.41688330495005815,
+  "high_recall_weights": [
+    1.0,
+    2.3,
+    20.0
+  ],
+  "high_recall_rule": "highest CV macro-F1 with CV Fatal recall >= 0.3"
+}
