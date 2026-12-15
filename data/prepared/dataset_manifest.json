@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-15T13:42:13+00:00",
+  "source": {
+    "publisher": "Department for Transport (STATS19 road safety open data)",
+    "dataset_page": "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data",
+    "collision_url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2025.csv",
+    "guide_url": "https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+    "release": "final 2025",
+    "licence": "Open Government Licence v3.0",
+    "collision_sha256": "e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b",
+    "guide_sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+    "vehicle_url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2025.csv",
+    "vehicle_sha256": "f1c14a413db6e6aee839d98b5d910535a0654119cdc9f9bbccfc6e408542e498"
+  },
+  "rows_raw": 101525,
+  "rows_prepared": 101525,
+  "exclusions": {
+    "rows_dropped_for_target": 0,
+    "note": "No rows dropped: every row has a valid collision_severity (1/2/3) and year 2025. Unknown predictor codes are kept as explicit categories, not dropped."
+  },
+  "unit_of_analysis": "one police-reported injury collision (collision_index)",
+  "prediction_moment": "immediately before impact",
+  "geographic_unit": "police_force",
+  "split_rule": "hold out whole nation with fewest collisions and >= 100 Fatal; remaining areas stratified 80/20 development/familiar test, seed 42",
+  "unseen_area": {
+    "country": "Scotland",
+    "police_force_codes": [
+      99
+    ]
+  },
+  "split_sizes": {
+    "development": 77936,
+    "test_familiar_area": 19485,
+    "test_unseen_area": 4104
+  },
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1"
+  },
+  "files": [
+    "collisions_2025_prepared.csv",
+    "features.json",
+    "target_mapping.json",
+    "split_assignments.csv",
+    "feature_audit.csv"
+  ]
+}

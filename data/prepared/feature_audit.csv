@@ -1,0 +1,54 @@
+column,meaning,known_before_impact,role,included_as_predictor,reason
+collision_index,Unique collision ID,n/a,id,False,Identifier; used for joins/assertions only
+collision_year,Year of collision,yes,not a predictor,False,Constant (2025) in this release
+collision_ref_no,Police in-year reference,n/a,id,False,Identifier
+location_easting_osgr,OS grid easting,yes,geo (map only),False,See coordinate decision below
+location_northing_osgr,OS grid northing,yes,geo (map only),False,See coordinate decision below
+longitude,Longitude,yes,geo (map only),False,See coordinate decision below
+latitude,Latitude,yes,geo (map only),False,See coordinate decision below
+police_force,Police force area,yes,geo (split unit),False,Defines geographic split; a predictor would let the model memorise areas
+collision_severity,Fatal/Serious/Slight,no,target,False,Target
+number_of_vehicles,Vehicles involved,no,excluded,False,Fixed by the crash itself (e.g. pile-ups); not reliably known immediately before impact
+number_of_casualties,Casualties,no,excluded,False,Outcome-derived leakage
+date,Date,yes,source of month,False,Raw date not used; month derived
+day_of_week,Day of week (1=Sunday),yes,predictor,True,Temporal context; nominal codes
+time,Time HH:MM,yes,source of hour,False,Raw time not used; hour derived
+local_authority_district,Local authority (historic code),yes,excluded,False,Geographic ID; high cardinality; area memorisation
+local_authority_ons_district,ONS local authority,yes,excluded,False,Geographic ID
+local_authority_highway,Highway authority,yes,excluded,False,Geographic ID
+local_authority_highway_current,Current highway authority,yes,excluded,False,Geographic ID
+first_road_class,Class of first road,yes,predictor,True,Road hierarchy
+first_road_number,Road number,yes,excluded,False,"Identifier of a specific road, not a property"
+road_type,Carriageway type,yes,predictor,True,Road design
+speed_limit,Speed limit (mph),yes,predictor,True,Genuine measured quantity; -1/99 -> missing
+junction_detail_historic,"Junction detail, 2011 spec",yes,excluded,False,Old spec; superseded by junction_detail
+junction_detail,"Junction detail, 2024 spec",yes,predictor,True,Road layout; possible spec discontinuity (source 5)
+junction_control,Junction control,yes,predictor,True,Road layout; -1 mostly means 'not at junction' (checked when building the modelling table)
+second_road_class,Class of second road,yes,predictor,True,Junction context
+second_road_number,Second road number,yes,excluded,False,Identifier of a specific road
+pedestrian_crossing_human_control_historic,"Crossing control, 2011 spec",yes,excluded,False,Old spec; superseded
+pedestrian_crossing_physical_facilities_historic,"Crossing facilities, 2011 spec",yes,excluded,False,Old spec; superseded
+pedestrian_crossing,"Pedestrian crossing, 2024 spec",yes,predictor,True,Road infrastructure
+light_conditions,Light conditions,yes,predictor,True,Environment
+weather_conditions,Weather,yes,predictor,True,Environment
+road_surface_conditions,Road surface,yes,predictor,True,Environment
+special_conditions_at_site,"Special conditions, 2011 spec",yes,excluded,False,"Old-spec field, -1 for ~87% of 2025 rows; content covered by carriageway_hazards"
+carriageway_hazards_historic,"Hazards, 2011 spec",yes,excluded,False,Old spec; superseded
+carriageway_hazards,"Hazards/defects, 2024 spec",yes,predictor,True,"Pre-existing site conditions (roadworks, objects, defects)"
+urban_or_rural_area,Urban/rural,yes,predictor,True,Environment
+did_police_officer_attend_scene_of_accident,Police attended,no,excluded,False,Emergency-response detail decided after the crash; outcome-related
+trunk_road_flag,Trunk road,yes,predictor,True,Road hierarchy
+lsoa_of_accident_location,Small statistical area,yes,excluded,False,Geographic ID; England & Wales only
+enhanced_severity_collision,Enhanced severity,no,excluded,False,Refined version of the target: leakage
+collision_injury_based,Severity from IBRS?,no,label-quality metadata,False,"Describes how the LABEL was recorded; kept for analysis, never a predictor"
+collision_adjusted_severity_serious,Adjustment probability (serious),no,excluded,False,Outcome-derived leakage
+collision_adjusted_severity_slight,Adjustment probability (slight),no,excluded,False,Outcome-derived leakage
+hour,Hour of day from `time`,yes,predictor,True,"Temporal context; cyclic, encoding chosen in notebook 02"
+month,Month from `date`,yes,predictor,True,"Seasonality; cyclic, encoding chosen in notebook 02"
+veh_pedal_cycle,Any vehicle of type [1] involved (vehicle table),yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_motorcycle,"Any vehicle of type [2, 3, 4, 5, 23, 97] involved (vehicle table)",yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_car,"Any vehicle of type [8, 9] involved (vehicle table)",yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_light_goods,Any vehicle of type [19] involved (vehicle table),yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_heavy_goods,"Any vehicle of type [20, 21, 98] involved (vehicle table)",yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_bus,"Any vehicle of type [10, 11] involved (vehicle table)",yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
+veh_other,"Any vehicle of type [16, 17, 18, 22, 33, 90, 99, -1] involved (vehicle table)",yes,predictor,True,Type of the vehicles about to collide; the number of vehicles stays excluded
