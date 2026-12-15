@@ -1,0 +1,3 @@
+test_set,fatal_true_total,fatal_predicted_less_severe,fatal_predicted_slight,serious_true_total,serious_predicted_slight,fatal_under_rate,serious_to_slight_rate
+familiar_area,266,245,145,4703,2989,0.921,0.636
+unseen_area,126,102,26,1676,660,0.81,0.394

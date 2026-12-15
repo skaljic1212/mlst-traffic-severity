@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-15T14:25:28+00:00",
+  "selection_rule": "highest mean grouped-CV macro-F1; simpler family wins if within 0.005",
+  "decision_rule": {
+    "rule": "predicted class = argmax(probability * weight)",
+    "class_order": [
+      "Slight",
+      "Serious",
+      "Fatal"
+    ],
+    "weights": [
+      1.0,
+      2.35,
+      11.687
+    ],
+    "tuned_on": "out-of-fold grouped-CV probabilities of the selected configuration (development data only)",
+    "cv_macro_f1_argmax": 0.31085445723341854,
+    "cv_macro_f1_tuned": 0.41688330495005815,
+    "high_recall_weights": [
+      1.0,
+      2.3,
+      20.0
+    ],
+    "high_recall_rule": "highest CV macro-F1 with CV Fatal recall >= 0.3"
+  },
+  "n_folds": 5,
+  "selected_family": "LogisticRegression",
+  "selected_params": {
+    "C": 0.1,
+    "class_weight": null
+  },
+  "selected_file": "selected_pipeline.joblib",
+  "selected_sha256": "b75c0e51d342883fa72c0dae9f770130cc53fade2e02b18d83771afbdc7fd076",
+  "model_files": [
+    "Dummy_pipeline.joblib",
+    "LogisticRegression_pipeline.joblib",
+    "RandomForest_pipeline.joblib",
+    "HistGradientBoosting_pipeline.joblib",
+    "XGBoost_pipeline.joblib"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1"
+  },
+  "part1_collision_sha256": "e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b"
+}

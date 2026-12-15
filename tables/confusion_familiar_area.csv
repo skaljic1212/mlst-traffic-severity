@@ -1,0 +1,4 @@
+,pred_Slight,pred_Serious,pred_Fatal
+true_Slight,11735,2629,152
+true_Serious,2989,1607,107
+true_Fatal,145,100,21
