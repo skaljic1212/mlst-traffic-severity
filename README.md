@@ -3,7 +3,10 @@
 Predicts the recorded severity (Slight / Serious / Fatal) of a police-reported injury collision in Great Britain
 from conditions known immediately before impact (road, junction, light, weather, speed limit, time, vehicle types),
 and tests transfer to an area excluded from training (Scotland) and to the previous year (2024).
-Retrospective study of DfT STATS19 data. Full write-up: [`REPORT.md`](REPORT.md).
+Retrospective study of DfT STATS19 data.
+
+**Documentation:** [project report (PDF)](docs/MLST_Report.pdf) · [Word version](docs/MLST_Report.docx) ·
+[presentation](docs/MLST_Presentation.pptx) · [`REPORT.md`](REPORT.md), a short summary generated from the result tables.
 
 **Team:** Faris Maglajlija · Omar Junuzovic · Harun Avdic · Tarik Skaljic
 
