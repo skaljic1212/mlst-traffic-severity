@@ -6,7 +6,7 @@ and tests transfer to an area excluded from training (Scotland) and to the previ
 Retrospective study of DfT STATS19 data.
 
 **Documentation:** [project report (PDF)](docs/MLST_Report.pdf) · [Word version](docs/MLST_Report.docx) ·
-[presentation](docs/MLST_Presentation.pptx) · [`REPORT.md`](REPORT.md), a short summary generated from the result tables.
+[presentation](docs/MLST_Presentation.pptx) · [estimator demo video](docs/MLST_Estimator_Demo.mp4) · [`REPORT.md`](REPORT.md), a short summary generated from the result tables.
 
 **Team:** Faris Maglajlija · Omar Junuzovic · Harun Avdic · Tarik Skaljic
 
@@ -64,6 +64,10 @@ The same pipeline as scripts:
     python src/prepare_data.py   --base ./traffic_severity    # downloads 2025 data from DfT, builds table and split
     python src/train_evaluate.py --base ./traffic_severity    # model search, selection, refit, test evaluation
     python src/demo.py           --base ./traffic_severity    # demo scenario
+
+Interactive severity estimator in the browser (uses the frozen model in `models/`; opens http://127.0.0.1:8765):
+
+    python src/app.py
 
 Seed 42; exact versions in `requirements.txt` / `environment.json`.
 
