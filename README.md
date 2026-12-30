@@ -6,7 +6,8 @@ and tests transfer to an area excluded from training (Scotland) and to the previ
 Retrospective study of DfT STATS19 data.
 
 **Documentation:** [project report (PDF)](docs/MLST_Report.pdf) · [Word version](docs/MLST_Report.docx) ·
-[presentation](docs/MLST_Presentation.pptx) · [estimator demo video](docs/MLST_Estimator_Demo.mp4) · [`REPORT.md`](REPORT.md), a short summary generated from the result tables.
+[presentation](docs/MLST_Presentation.pptx) · [estimator demo video](docs/MLST_Estimator_Demo.mp4) ·
+[`REPORT.md`](REPORT.md), a short summary generated from the result tables.
 
 **Team:** Faris Maglajlija · Omar Junuzovic · Harun Avdic · Tarik Skaljic
 
